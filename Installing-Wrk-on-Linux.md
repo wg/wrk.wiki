@@ -13,7 +13,7 @@ sudo apt-get install git
 git clone https://github.com/wg/wrk.git
 cd wrk
 make
-# the output of `make` is the wrk executable, so let's put that somewhere in your PATH
+# move the executable to somewhere in your PATH
 sudo cp wrk /usr/local/bin
 ```
 
@@ -29,7 +29,7 @@ sudo yum install  git
 git clone https://github.com/wg/wrk.git
 cd wrk
 make
-# the output of `make` is the wrk executable, so let's put that somewhere in your PATH
+# move the executable to somewhere in your PATH
 sudo cp wrk /somewhere/in/your/PATH
 ```
 
