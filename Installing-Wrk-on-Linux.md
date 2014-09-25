@@ -13,6 +13,8 @@ sudo apt-get install git
 git clone https://github.com/wg/wrk.git
 cd wrk
 make
+# the output of `make` is the wrk executable, so let's put that somewhere in your PATH
+sudo cp wrk /usr/local/bin
 ```
 
 Installs the build tools, open ssl dev libs (including headers), and git. Then uses git to download wrk and build.
@@ -27,6 +29,8 @@ sudo yum install  git
 git clone https://github.com/wg/wrk.git
 cd wrk
 make
+# the output of `make` is the wrk executable, so let's put that somewhere in your PATH
+sudo cp wrk /somewhere/in/your/PATH
 ```
 
 
