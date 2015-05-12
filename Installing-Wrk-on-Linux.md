@@ -7,9 +7,7 @@ What follows is brief instructions on how to install wrk on Linux.
 #Ubuntu/Debian (clean box)
 
 ```bash
-sudo apt-get install build-essential
-sudo apt-get install libssl-dev
-sudo apt-get install git
+sudo apt-get install build-essential libssl-dev git
 git clone https://github.com/wg/wrk.git
 cd wrk
 make
