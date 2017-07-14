@@ -8,7 +8,7 @@ What follows is brief instructions on how to install wrk on Linux.
 
 ```bash
 sudo apt-get install build-essential libssl-dev git -y
-git clone https://github.com/wg/wrk.git
+git clone https://github.com/wg/wrk.git wrk
 cd wrk
 make
 # move the executable to somewhere in your PATH, ex:
