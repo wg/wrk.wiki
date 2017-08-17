@@ -21,9 +21,9 @@ The above installs build tools, open ssl dev libs (including headers), and git. 
 # CentOS / RedHat / Fedora
 
 ```bash
-sudo  yum groupinstall 'Development Tools'
-sudo yum install  openssl-devel
-sudo yum install  git
+sudo yum groupinstall 'Development Tools'
+sudo yum install openssl-devel
+sudo yum install git
 git clone https://github.com/wg/wrk.git wrk
 cd wrk
 make
