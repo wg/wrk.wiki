@@ -22,8 +22,7 @@ The above installs build tools, open ssl dev libs (including headers), and git. 
 
 ```bash
 sudo yum groupinstall 'Development Tools'
-sudo yum install openssl-devel
-sudo yum install git
+sudo yum install -y openssl-devel git 
 git clone https://github.com/wg/wrk.git wrk
 cd wrk
 make
