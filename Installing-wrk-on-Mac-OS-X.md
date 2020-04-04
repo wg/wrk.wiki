@@ -1,21 +1,25 @@
-# The easy route: install using Homebrew
+# The easy route
 
 * Install Homebrew. See the instructions at [brew.sh](http://brew.sh)
-* Install `wrk`: `brew install wrk`
+* Install `wrk`: 
+
+```
+brew install wrk
+```
 
 That's it.
 
 # The longer version: compiling wrk from source
 
-* Go to app store and install OSX developer tools, i.e., Xcode.
-* Ensure that you have the xcode command line tools installed.
+* Go to the Mac App Store and install OSX developer tools, i.e., Xcode.
+* Ensure that you have the Xcode command line tools installed.
 
 ```
-xcode-select --install 
+xcode-select --install
 ```
 
 * Install Homebrew. See the instructions at [brew.sh](http://brew.sh)
-* Install openssl latest lib this will put lib files and *.h files on your OSX box
+* Install OpenSSL latest lib. This will put lib files and *.h files on your OSX box
 
 ```
 brew install openssl
@@ -27,28 +31,28 @@ brew install openssl
 brew install git
 ```
 
-* Ensure that the search order for openssl and brew is ahead of system bin
-* You can do the last step by putting this in your ~/.profile
+* Ensure that the search order for OpenSSL and brew is ahead of system bin
+* You can do the last step by putting this in your `~/.profile`
 
 ```
 export PATH=/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 ```
 
-* Note that brew installs packages to /usr/local/bin
+* Note that brew installs packages to `/usr/local/bin`
 
 
 * Download the source code
 ```
- git clone https://github.com/wg/wrk.git
- cd wrk
+git clone https://github.com/wg/wrk.git
+cd wrk
 ```
 
 * Now you need to edit the Makefile and add a few things
 
 Change the first two lines from:
 ```
-CFLAGS  := -std=c99 -Wall -O2 -D_REENTRANT 
-LIBS    := -lpthread -lm -lcrypto -lssl 
+CFLAGS  := -std=c99 -Wall -O2 -D_REENTRANT
+LIBS    := -lpthread -lm -lcrypto -lssl
 ```
 
 To: 
@@ -58,11 +62,11 @@ CFLAGS  := -std=c99 -Wall -O2 -D_REENTRANT -I/usr/local/opt/openssl/include
 LIBS    := -lpthread -lm -lcrypto -lssl -L/usr/local/opt/openssl/lib
 ```
 
-* Note the last step just adds the libs and headers to the openssl that brew installed.
+* Note the last step just adds the libs and headers to the OpenSSL that brew installed.
 
 * Now run make
 ```
-  make
+make
 ```
 
 * Expected output
