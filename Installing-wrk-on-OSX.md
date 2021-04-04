@@ -1,6 +1,7 @@
 1. On MacOs x86_64 Intel
-```
-$brew install wrk
+
+```sh
+brew install wrk
 ```
 
 2. On MacOs ARM M1
